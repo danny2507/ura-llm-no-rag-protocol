@@ -1,0 +1,15 @@
+{
+  "budget_tokens": 2000000,
+  "count_embeddings": false,
+  "count_judge": true,
+  "keys": [
+    {
+      "name": "key_1",
+      "api_key": "sk-..."
+    },
+    {
+      "name": "key_2",
+      "api_key": "sk-..."
+    }
+  ]
+}
